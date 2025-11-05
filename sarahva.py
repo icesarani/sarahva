@@ -104,6 +104,9 @@ def subrun():
         elif 'do you love me' in rec:
             amor()
 
+        elif 'sing' in rec:
+            sing()
+
         else:
             print("+Try again")
             talk("Try again")
@@ -360,6 +363,37 @@ def wiki(rec):
 def amor():
     print("+I do love you "+namey)
     talk("I do love you "+namey)
+
+def sing():
+    '''Sing a song // Usage: say "sing" and Sarah will sing a song for you'''
+
+    print("+I will sing a song for you!")
+    talk("I will sing a song for you!")
+    time.sleep(1)
+
+    # Sarah sings with musical notes
+    print("+La la la la la!")
+    talk("La la la la la!")
+    time.sleep(0.5)
+
+    print("+Do re mi fa sol la si do!")
+    talk("Do re mi fa sol la si do!")
+    time.sleep(0.5)
+
+    print("+I'm a virtual assistant, singing just for you!")
+    talk("I'm a virtual assistant, singing just for you!")
+    time.sleep(0.5)
+
+    print("+Technology and music, that's what I do!")
+    talk("Technology and music, that's what I do!")
+    time.sleep(0.5)
+
+    print("+La la la la la!")
+    talk("La la la la la!")
+    time.sleep(1)
+
+    print("+Thank you for listening!")
+    talk("Thank you for listening!")
 
 jt = True
 while jt == True:
